@@ -1,0 +1,15 @@
+# Ignore Python virtual environments
+.venv/
+.drew*/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# IDE and OS-specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
