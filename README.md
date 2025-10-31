@@ -9,7 +9,7 @@ This project trains and tests a simple neural network on the MNIST dataset using
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Andrew-Aniagboso/mnist.git
+git clone https://github.com/Andrew-Aniagboso/mnist-tensorflow-project.git
 cd mnist-tensorflow-project
 ```
 
